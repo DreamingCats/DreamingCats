@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 😄Producing bugs!  
 😄整点让人眼前一亮的,或是让人眼前一黑的  
 
-# My Four Principles
+# My Principles
 
 ## 1. Understand
 
@@ -38,7 +38,9 @@ Shitizens Live Matter.
 
 Asking a question is just as important as getting an answer.
 
+## 5. PURPOSE
 
+Seek knowledge, happiness and freedom.
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=DreamingCats.DreamingCats)
 
