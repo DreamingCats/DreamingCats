@@ -44,7 +44,7 @@ Seek knowledge, happiness and freedom.
 
 ## 6. Development Priority
 
-Technology > Humanity > Nationality
+Science and Technology > Humanity > Nationality
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=DreamingCats.DreamingCats)
 
