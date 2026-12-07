@@ -38,9 +38,13 @@ Shitizens Live Matter.
 
 Asking a question is just as important as getting an answer.
 
-## 5. PURPOSE
+## 5. Purpose
 
 Seek knowledge, happiness and freedom.
+
+## 6. Development Priority
+
+Technology > Humanity > Nationality
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=DreamingCats.DreamingCats)
 
